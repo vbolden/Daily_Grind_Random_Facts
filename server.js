@@ -21,7 +21,7 @@ app.get("/api/fun-fact", async (req, res) => {
     } catch (error) {
         if (error.response) {
             console.error('API Error:', error.response.status, error.response.data);
-            res.status(error.response.status).json({ message: 'Error fetching data from external API.' });
+            res.status(error.response.status).json({ message: 'Error fetching fun fact.' });
         } else {
             console.error('Network Error:', error.message);
             res.status(500).json({ message: 'A network error occurred.' });
